@@ -57,7 +57,7 @@ export const relato = {
     cifras: [
       { valor: t('−75 %', '−75%'), rotulo: t('ciclo de CI/CD, de ~21 a 3–5 min', 'CI/CD cycle, from ~21 to 3–5 min'), fuente: 'WORK EXPERIENCE > WirData 2' },
       { valor: t('nov 2026', 'Nov 2026'), rotulo: t('CRM en Odoo en producción', 'Odoo CRM in production'), fuente: 'WORK EXPERIENCE > WirData 4' },
-      { valor: t('>65 %', '>65%'), rotulo: t('menos tokens con gobernanza de agentes', 'fewer tokens with agent governance'), fuente: 'WORK EXPERIENCE > WirData 6' },
+      { valor: t('>65 %', '>65%'), rotulo: t('menos contexto cargado por tarea (estimado)', 'less context loaded per task (estimate)'), fuente: 'WORK EXPERIENCE > WirData 6' },
     ],
   },
 
@@ -161,13 +161,13 @@ export const relato = {
         { id: 'produccion-2', rotulo: t('−75 %', '−75%'), frase: t('CI/CD en GitHub Actions con Testcontainers: el ciclo de despliegue baja de ~21 min a 3–5 min.', 'CI/CD in GitHub Actions with Testcontainers: the deployment cycle drops from ~21 min to 3–5 min.'), tipo: 'hecho', fuente: 'WORK EXPERIENCE > WirData 2' },
         { id: 'produccion-3', rotulo: t('Con el cliente', 'With the client'), frase: t('Relevo el flujo comercial de un cliente externo en reuniones semanales con sus directivos.', "I gather an external client's sales workflow in weekly meetings with its executives."), tipo: 'hecho', fuente: 'WORK EXPERIENCE > WirData 3' },
         { id: 'produccion-4', rotulo: t('En producción', 'In production'), frase: t('Un CRM a medida en Odoo 19, en producción desde noviembre de 2026, dirigiendo agentes de IA con specs y auditoría de PR.', 'A custom Odoo 19 CRM, in production since November 2026, directing AI agents through specs and PR audits.'), tipo: 'hecho', fuente: 'WORK EXPERIENCE > WirData 4' },
-        { id: 'produccion-5', rotulo: t('>65 %', '>65%'), frase: t('Gobernanza de agentes de IA: más de un 65 % menos de tokens.', 'AI agent governance: over 65% fewer tokens.'), tipo: 'hecho', fuente: 'WORK EXPERIENCE > WirData 6' },
+        { id: 'produccion-5', rotulo: t('>65 %', '>65%'), frase: t('Gobernanza de agentes de IA: estimo más de un 65 % menos de contexto cargado.', 'AI agent governance: an estimated 65%+ less context loaded.'), tipo: 'hecho', fuente: 'WORK EXPERIENCE > WirData 6' },
       ],
       mas: [
         t('Participé en la reestructuración bajo DDD del microservicio de virtualización sobre XCP-ng, dentro del panel de servicios IaaS y SaaS (TypeScript, Kubernetes, Galera).', 'Contributed to restructuring the XCP-ng virtualization microservice around DDD, part of the IaaS and SaaS platform (TypeScript, Kubernetes, Galera).'),
         t('Estrategia de asignación transaccional de recursos con RabbitMQ (consistencia eventual).', 'Transactional resource allocation strategy using RabbitMQ (eventual consistency).'),
         t('El flujo comercial, especificado en Odoo CRM con dos tableros Kanban y revisado con una auditoría UX por rol (36 hallazgos).', 'The sales workflow, specified in Odoo CRM as two Kanban boards and reviewed through a role-based UX audit (36 findings).'),
-        t('El módulo de Odoo: único mantenedor, CI en GitHub Actions, pruebas unitarias y E2E con Playwright, 98 % de cobertura; desplegado con Docker y Portainer, con un importador de 12 meses de datos; capacité a los equipos de Ventas y Leads.', 'The Odoo module: sole maintainer, CI in GitHub Actions, unit and E2E tests with Playwright, 98% coverage; deployed with Docker and Portainer with an importer for 12 months of data; trained the Sales and Leads teams.'),
+        t('El módulo de Odoo: único mantenedor, CI en GitHub Actions, pruebas unitarias y E2E con Playwright, 98 % de cobertura; desplegado con Docker y Portainer; capacité a los equipos de Ventas y Leads.', 'The Odoo module: sole maintainer, CI in GitHub Actions, unit and E2E tests with Playwright, 98% coverage; deployed with Docker and Portainer; trained the Sales and Leads teams.'),
         t('Plataforma de IA híbrida: LiteLLM, PostgreSQL y Hermes Agent, con modelos locales en vLLM sobre GPU NVIDIA T4; definí 8 de sus 21 decisiones técnicas.', 'Hybrid AI platform: LiteLLM, PostgreSQL and Hermes Agent, with local models on vLLM over NVIDIA T4 GPUs; defined 8 of its 21 technical decisions.'),
         t('Trazabilidad distribuida propagando Trace IDs por HTTP para auditoría centralizada.', 'Distributed tracing by propagating HTTP Trace IDs for centralized auditing.'),
         t('Operación NOC con Zabbix, NetBox, pfSense y Xen Orchestra; incidentes en gateways satelitales con respuesta en 15–30 min y un incidente crítico de PSU resuelto en menos de medio día.', 'NOC operations with Zabbix, NetBox, pfSense and Xen Orchestra; satellite gateway incidents with 15–30 min response time and a critical PSU incident resolved in under half a day.'),
